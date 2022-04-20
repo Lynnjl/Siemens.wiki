@@ -9,6 +9,7 @@ There are _n_ jobs and _m_ machines. Each job _i_ comprises  _n_i_ operations{_o
 8 All machines are not always identical.
 
 The problem aims to minimize the make span, maximize the machine workload and total machine workload.  Thus you should give thesequence of the jobs and operations for each machine and compute the total make span.
+
 Dataset：
 
 6   6   1
