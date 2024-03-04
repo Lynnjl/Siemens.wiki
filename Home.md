@@ -31,5 +31,10 @@ Write a SQL query that displays what each customer spent per month, if that valu
 # Task 6: Bash
 You have the following API endpoint: https://reqres.in/api/users (Description can be found here: https://reqres.in/) Create a Bash script that calls the API. From the result, extract the user object of George Edwards (yes, the user exists). In the user object, change the mail (locally, no need to call any API from here) to [edwards.george@reqres.in](mailto:edwards.george@reqres.in) and store the single user object to a file. Do not use temporary files, all needs to happen in memory. You can assume that you can use the typically installed Linux command line tools in your bash script (including tee, grep, sed, jq). Please provide your Bash-only script.
 # Task 7: 
-
+ Given an image, you need to write a Python function that uses computer vision techniques to detect the target object（a cat or a dog) in the image and draw a bounding box around it. The specific requirements are as follows:
+1. Write a function def detect_object(image_path, object_name), where image_path is the path of the input image and object_name is the name of the target object.
+2. The function should use a computer vision library in Python, such as OpenCV, PyTorch, TensorFlow, etc., to load and process the image.
+3. Use a pre-trained object detection model, such as SSD, YOLO, Faster R-CNN, etc., to detect the target object in the image.
+4. Draw a bounding box around the target object and save the image with the bounding box locally.
+5. If the target object exists in the image, the function should return True; if not, it should return False.
 Bonus task: store all the users within this API including the particular change as mentioned above in a file.
