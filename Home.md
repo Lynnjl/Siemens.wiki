@@ -42,7 +42,7 @@ df = pd.read_csv('customer_data.csv')
 ### TODO: Analyze and visualize the most important predictors
 
 
-#Task2 Anomaly Detection System
+# Task2 Anomaly Detection System
 Develop an anomaly detection system for industrial sensor data
 
 1. Dataset contains:
