@@ -15,7 +15,7 @@ Build a model to predict whether bank customers will churn
    d) Evaluate model performance and explain which features are most important for prediction
    e) Propose recommendations on how to apply the model to business decisions
 
-# Sample code framework:
+## Sample code framework:
 import pandas as pd
 import numpy as np
 from sklearn.model_selection import train_test_split
@@ -23,18 +23,18 @@ from sklearn.preprocessing import StandardScaler
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.metrics import classification_report, roc_auc_score
 
-# Load and explore data
+### Load and explore data
 df = pd.read_csv('customer_data.csv')
-# TODO: Complete data exploration and preprocessing
+### TODO: Complete data exploration and preprocessing
 
-# Feature engineering
-# TODO: Implement feature selection and engineering
+### Feature engineering
+### TODO: Implement feature selection and engineering
 
-# Model building and evaluation
-# TODO: Implement multiple models and compare performance
+### Model building and evaluation
+### TODO: Implement multiple models and compare performance
 
 
 
-# Feature importance analysis
-# TODO: Analyze and visualize the most important predictors
+### Feature importance analysis
+### TODO: Analyze and visualize the most important predictors
 
