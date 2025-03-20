@@ -81,3 +81,19 @@ data = pd.read_csv('sensor_readings.csv')
 ### TODO: Design and implement anomaly explanation functionality
 
 ### TODO: Optimize detection thresholds
+
+# Task 3 Build a Retrieval-Augmented Generation (RAG) system for customer support
+
+1. Data:
+   - Technical documentation library
+   - Product manuals and FAQs
+   - Historical customer queries and solutions
+   
+2. Requirements:
+   - Implement efficient document indexing and retrieval mechanisms
+   - Design optimal document chunking strategies
+   - Implement vector embedding generation and storage
+   - Generate coherent and accurate responses through an LLM
+   - Add source citations and confidence assessments 
+   - Use Streamlit or Gradio as the frontend, and implement streaming output
+   
