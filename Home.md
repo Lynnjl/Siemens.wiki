@@ -16,7 +16,7 @@ Build a model to predict whether bank customers will churn
    - Propose recommendations on how to apply the model to business decisions
    - You can mock some data for testing
 
-## Sample code framework:
+#### Sample code framework:
 import pandas as pd
 
 import numpy as np
