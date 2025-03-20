@@ -14,13 +14,19 @@ Build a model to predict whether bank customers will churn
    c) Build and compare at least 3 different models
    d) Evaluate model performance and explain which features are most important for prediction
    e) Propose recommendations on how to apply the model to business decisions
+   f) You can mock some data for testing
 
 ## Sample code framework:
 import pandas as pd
+
 import numpy as np
+
 from sklearn.model_selection import train_test_split
+
 from sklearn.preprocessing import StandardScaler
+
 from sklearn.ensemble import RandomForestClassifier
+
 from sklearn.metrics import classification_report, roc_auc_score
 
 ### Load and explore data
