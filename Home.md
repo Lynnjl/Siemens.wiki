@@ -7,6 +7,7 @@ Build a model to predict whether bank customers will churn
    - Behavioral features (account balance, transaction frequency, etc.)
    - Customer service interaction records
    - Whether they churned (target variable)
+   - data sample: please find the "customer_churn_sample.csv"
 
 2. Requirements:
    - Perform exploratory data analysis to identify potential churn indicators
@@ -14,7 +15,7 @@ Build a model to predict whether bank customers will churn
    - Build and compare at least 3 different models
    - Evaluate model performance and explain which features are most important for prediction
    - Propose recommendations on how to apply the model to business decisions
-   - You can mock some data for testing
+ 
 
 #### Sample code framework:
 import pandas as pd
@@ -50,7 +51,7 @@ Develop an anomaly detection system for industrial sensor data
    - Readings from 20 different sensors
    - Environmental conditions (temperature, humidity, etc.)
    - Historically labeled anomaly events (very few)
-
+   - data sample: please find the industrial_sensor_anomaly_data.csv "customer_churn_sample.csv"
 2. Requirements:
    - Implement unsupervised and semi-supervised anomaly detection methods
    - Consider temporal correlations in sensor data
@@ -88,6 +89,7 @@ data = pd.read_csv('sensor_readings.csv')
    - Technical documentation library
    - Product manuals and FAQs
    - Historical customer queries and solutions
+   - please find some data in the website: https://www.ad.siemens.com.cn/productportal/prods/sinamics%20v90/00_selectionziliao.html
    
 2. Requirements:
    - Implement efficient document indexing and retrieval mechanisms
@@ -104,6 +106,7 @@ Build a multimodal sentiment analysis system integrating text, audio, and images
    - Customer feedback (text reviews)
    - Customer service call recordings
    - Images of product usage/experience
+   - You can just mock or find some sample data in the internet.
    
 2. Requirements:
    - Implement separate sentiment analysis modules for each modality
