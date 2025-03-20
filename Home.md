@@ -1,4 +1,4 @@
-# # TASK 1:Customer Churn Prediction Model
+# TASK 1:Customer Churn Prediction Model
 Build a model to predict whether bank customers will churn
 
 1. Dataset includes the following features:
@@ -16,7 +16,7 @@ Build a model to predict whether bank customers will churn
    e) Propose recommendations on how to apply the model to business decisions
    f) You can mock some data for testing
 
-## ## Sample code framework:
+## Sample code framework:
 import pandas as pd
 
 import numpy as np
@@ -29,18 +29,15 @@ from sklearn.ensemble import RandomForestClassifier
 
 from sklearn.metrics import classification_report, roc_auc_score
 
-### ### Load and explore data
+### Load and explore data
 df = pd.read_csv('customer_data.csv')
-### ### TODO: Complete data exploration and preprocessing
+### TODO: Complete data exploration and preprocessing
 
-### ### Feature engineering
-### ### TODO: Implement feature selection and engineering
+### Feature engineering
+### TODO: Implement feature selection and engineering
 
-### ### Model building and evaluation
-### ### TODO: Implement multiple models and compare performance
-
-
-
+### Model building and evaluation
+### TODO: Implement multiple models and compare performance
 ### Feature importance analysis
 ### TODO: Analyze and visualize the most important predictors
 
