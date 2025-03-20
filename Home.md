@@ -9,12 +9,12 @@ Build a model to predict whether bank customers will churn
    - Whether they churned (target variable)
 
 2. Requirements:
-   a) Perform exploratory data analysis to identify potential churn indicators
-   b) Implement feature engineering, handling missing values and outliers
-   c) Build and compare at least 3 different models
-   d) Evaluate model performance and explain which features are most important for prediction
-   e) Propose recommendations on how to apply the model to business decisions
-   f) You can mock some data for testing
+   - Perform exploratory data analysis to identify potential churn indicators
+   - Implement feature engineering, handling missing values and outliers
+   - Build and compare at least 3 different models
+   - Evaluate model performance and explain which features are most important for prediction
+   - Propose recommendations on how to apply the model to business decisions
+   - You can mock some data for testing
 
 ## Sample code framework:
 import pandas as pd
