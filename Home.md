@@ -106,9 +106,9 @@ Build a multimodal sentiment analysis system integrating text, audio, and images
    - Images of product usage/experience
    
 2. Requirements:
-   a) Implement separate sentiment analysis modules for each modality
-   b) Design and implement modality fusion strategies
-   c) Handle inconsistencies between modalities (e.g., positive text but negative voice)
-   d) Construct explainable output results
-   e) Optimize the system to support batch processing
+   - Implement separate sentiment analysis modules for each modality
+   - Design and implement modality fusion strategies
+   - Handle inconsistencies between modalities (e.g., positive text but negative voice)
+   - Construct explainable output results
+   - Optimize the system to support batch processing
    
