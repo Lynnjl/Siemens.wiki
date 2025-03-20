@@ -29,17 +29,17 @@ from sklearn.ensemble import RandomForestClassifier
 
 from sklearn.metrics import classification_report, roc_auc_score
 
-### Load and explore data
+#### Load and explore data
 df = pd.read_csv('customer_data.csv')
-### TODO: Complete data exploration and preprocessing
+#### TODO: Complete data exploration and preprocessing
 
-### Feature engineering
-### TODO: Implement feature selection and engineering
+#### Feature engineering
+#### TODO: Implement feature selection and engineering
 
-### Model building and evaluation
-### TODO: Implement multiple models and compare performance
-### Feature importance analysis
-### TODO: Analyze and visualize the most important predictors
+#### Model building and evaluation
+#### TODO: Implement multiple models and compare performance
+#### Feature importance analysis
+#### TODO: Analyze and visualize the most important predictors
 
 
 # Task2 Anomaly Detection System
@@ -58,7 +58,7 @@ Develop an anomaly detection system for industrial sensor data
    - Design a method to explain why an event was flagged as anomalous
    - Optimize detection thresholds to balance precision and recall
 
-## Sample code framework:
+#### Sample code framework:
 import pandas as pd
 
 import numpy as np
@@ -71,16 +71,16 @@ from sklearn.decomposition import PCA
 
 from pyod.models.auto_encoder import AutoEncoder
 
-### Load data
+#### Load data
 data = pd.read_csv('sensor_readings.csv')
 
-### TODO: Implement data preprocessing and feature engineering
+#### TODO: Implement data preprocessing and feature engineering
 
-### TODO: Implement and compare at least 3 different anomaly detection algorithms
+#### TODO: Implement and compare at least 3 different anomaly detection algorithms
 
-### TODO: Design and implement anomaly explanation functionality
+#### TODO: Design and implement anomaly explanation functionality
 
-### TODO: Optimize detection thresholds
+#### TODO: Optimize detection thresholds
 
 # Task 3 Build a Retrieval-Augmented Generation (RAG) system for customer support
 
