@@ -96,4 +96,19 @@ data = pd.read_csv('sensor_readings.csv')
    - Generate coherent and accurate responses through an LLM
    - Add source citations and confidence assessments 
    - Use Streamlit or Gradio as the frontend, and implement streaming output
+
+# Task 4 Multimodal Sentiment Analysis System
+Build a multimodal sentiment analysis system integrating text, audio, and images
+
+1. Data:
+   - Customer feedback (text reviews)
+   - Customer service call recordings
+   - Images of product usage/experience
+   
+2. Requirements:
+   a) Implement separate sentiment analysis modules for each modality
+   b) Design and implement modality fusion strategies
+   c) Handle inconsistencies between modalities (e.g., positive text but negative voice)
+   d) Construct explainable output results
+   e) Optimize the system to support batch processing
    
