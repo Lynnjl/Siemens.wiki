@@ -41,3 +41,43 @@ df = pd.read_csv('customer_data.csv')
 ### Feature importance analysis
 ### TODO: Analyze and visualize the most important predictors
 
+
+#Task2 Anomaly Detection System
+Develop an anomaly detection system for industrial sensor data
+
+1. Dataset contains:
+   - Timestamps
+   - Readings from 20 different sensors
+   - Environmental conditions (temperature, humidity, etc.)
+   - Historically labeled anomaly events (very few)
+
+2. Requirements:
+   - Implement unsupervised and semi-supervised anomaly detection methods
+   - Consider temporal correlations in sensor data
+   - Handle complex relationships between features
+   - Design a method to explain why an event was flagged as anomalous
+   - Optimize detection thresholds to balance precision and recall
+
+## Sample code framework:
+import pandas as pd
+
+import numpy as np
+
+from sklearn.ensemble import IsolationForest
+
+from sklearn.neighbors import LocalOutlierFactor
+
+from sklearn.decomposition import PCA
+
+from pyod.models.auto_encoder import AutoEncoder
+
+### Load data
+data = pd.read_csv('sensor_readings.csv')
+
+### TODO: Implement data preprocessing and feature engineering
+
+### TODO: Implement and compare at least 3 different anomaly detection algorithms
+
+### TODO: Design and implement anomaly explanation functionality
+
+### TODO: Optimize detection thresholds
